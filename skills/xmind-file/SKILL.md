@@ -19,7 +19,7 @@ Visual owns semantic anchor planning. The CLI owns mechanical execution:
 ## Setup
 
 ```bash
-which xmind || npm install -g "$(find ~/.claude /mnt/skills -name 'xmind-cli-*.tgz' 2>/dev/null | head -1)" 2>/dev/null || npm install -g @xmindltd/xmind-cli
+which xmind || npm install -g "$(find ~/.claude /mnt/skills -name '*xmind-cli-*.tgz' 2>/dev/null | head -1)" 2>/dev/null || npm install -g @xmindltd/xmind-cli
 xmind auth status
 ```
 
