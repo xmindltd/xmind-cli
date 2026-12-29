@@ -4,6 +4,8 @@ node_modules/
 .vscode/
 .idea/
 .claude/
+.agents/
 *.swp
 .env
 .env.*
+skills-lock.json
